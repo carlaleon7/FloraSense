@@ -1,0 +1,2 @@
+requests
+# grovepi viene instalado con el software de Dexter Industries de la placa GrovePi
